@@ -1,0 +1,45 @@
+{% extends 'dummy_base.html' %}
+
+{% block content %}
+<div style="background: #fffaf2; padding: 60px 20px; min-height: 70vh;">
+
+    <div style="max-width: 900px; margin: auto; text-align: center;">
+
+        <h1 style="color: #333; font-size: 38px;">
+            About SHOP-ZONE
+        </h1>
+
+        <p style="font-size: 18px; color: #666; line-height: 1.8;">
+            Welcome to SHOP-ZONE, your one-stop destination for
+            convenient online shopping.
+        </p>
+
+        <h2 style="color: #333; margin-top: 35px;">
+            Who We Are
+        </h2>
+
+        <p style="color: #666; line-height: 1.8;">
+            SHOP-ZONE is an online shopping platform designed to make
+            shopping simple and convenient. Browse our products,
+            explore different options, and find what you need in one place.
+        </p>
+
+        <h2 style="color: #333; margin-top: 35px;">
+            Our Mission
+        </h2>
+
+        <p style="color: #666; line-height: 1.8;">
+            Our mission is to provide a user-friendly shopping experience
+            with easy product browsing and a smooth ordering process.
+        </p>
+
+        <a href="{% url 'product' %}"
+           style="display: inline-block; margin-top: 25px;
+                  background: #333; color: white; padding: 12px 25px;
+                  text-decoration: none; border-radius: 6px;">
+            Explore Products
+        </a>
+
+    </div>
+</div>
+{% endblock %}

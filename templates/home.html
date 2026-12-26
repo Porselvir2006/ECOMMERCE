@@ -1,0 +1,40 @@
+{% extends 'dummy_base.html' %}
+
+{% block title %}Home | ECOMMERCE {% endblock %}
+
+{% block content %}
+
+<div class="container-fluid py-5"
+     style="background-color: #F5EDE2; min-height: 75vh;">
+
+    <div class="container text-center py-5">
+
+        <h1 class="display-3 fw-bold"
+            style="color: #0F3D3A;">
+            Welcome to ECOMMERCE
+        </h1>
+
+        <p class="lead mt-3 text-muted">
+            Discover your favorites. Shop with ease.
+        </p>
+
+        <p class="mb-4">
+            Find the products you love, all in one place.
+        </p>
+
+        <a href="{% url 'product' %}"
+           class="btn btn-lg text-white px-5 py-3"
+           style="background-color: #0F3D3A;">
+            Explore Products →
+        </a>
+
+        <div class="mt-5">
+            <p style="color: #0F3D3A;">
+                Simple Shopping • Quality Products • Happy Customers
+            </p>
+        </div>
+
+    </div>
+</div>
+
+{% endblock %}

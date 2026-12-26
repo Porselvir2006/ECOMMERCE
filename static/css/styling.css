@@ -1,0 +1,40 @@
+li {
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+li:hover {
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+    transform: translateY(-2px);
+}
+
+li:hover a {
+    color: #0d6efd;
+}
+#carouselExampleDark {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+#carouselExampleDark .carousel-inner,
+#carouselExampleDark .carousel-item {
+    height: 700px;
+}
+
+#carouselExampleDark .carousel-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
+@media (max-width: 768px) {
+    #carouselExampleDark .carousel-inner,
+    #carouselExampleDark .carousel-item {
+        height: 350px;
+    }
+}
